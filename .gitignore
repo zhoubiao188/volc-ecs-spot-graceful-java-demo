@@ -1,0 +1,6 @@
+target/
+logs/
+*.pid
+.idea/
+*.iml
+.DS_Store

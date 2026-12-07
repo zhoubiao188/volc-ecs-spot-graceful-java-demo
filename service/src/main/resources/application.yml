@@ -1,0 +1,21 @@
+server:
+  port: 18101
+  shutdown: graceful
+  tomcat:
+    threads:
+      max: 200
+    # 空闲 keep-alive 连接不要拖住优雅停机；生产环境按业务 RT 调整。
+    keep-alive-timeout: 1s
+
+spring:
+  lifecycle:
+    timeout-per-shutdown-phase: 30s
+
+app:
+  instance: a
+  work-ms: 300
+
+logging:
+  level:
+    root: warn
+    com.example.volcengine.ecs: info
